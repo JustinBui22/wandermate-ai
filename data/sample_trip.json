@@ -1,0 +1,19 @@
+{
+  "id": "demo-tokyo",
+  "name": "Tokyo Highlights",
+  "startDate": "2026-12-10",
+  "endDate": "2026-12-12",
+  "destinations": [
+    {
+      "id": "dest-tokyo",
+      "city": "Tokyo",
+      "activities": [
+        {"id": "act-1", "name": "Tsukiji market breakfast", "startAt": "2026-12-10T08:00:00", "endAt": "2026-12-10T09:00:00"},
+        {"id": "act-2", "name": "TeamLab exhibition", "startAt": "2026-12-10T11:30:00", "endAt": "2026-12-10T13:30:00"},
+        {"id": "act-3", "name": "Shibuya exploration", "startAt": "2026-12-10T17:30:00", "endAt": "2026-12-10T19:00:00"},
+        {"id": "act-4", "name": "Asakusa temple", "startAt": "2026-12-11T09:00:00", "endAt": "2026-12-11T11:00:00"},
+        {"id": "act-5", "name": "Ueno museum", "startAt": "2026-12-11T13:30:00", "endAt": "2026-12-11T15:00:00"}
+      ]
+    }
+  ]
+}
